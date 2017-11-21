@@ -10,11 +10,13 @@ If you want to play [FGFS](http://www.flightgear.org/) with a [Yoke](http://wiki
 
 A Mac book, Xcode (be able to build an app on the device), an iPhone (with acclerometer and teslameter)
 
-## Using App
+## Using the App
 
 Set the "IP address" to the IP address of your computer playing FGFS, set the Port and Frq (for frequency) if necessary. After clicking "Send", the app will send UDP data to your computer. If there is some error, try changing the "IP address" to a domain name (like "github.com") to let the app ask for authorization to use the network. 
 
 Tilt the phone to see changes in Aileron, Elevator, and Rudder. Click on the three buttons to set the current position to 0. Toggle Throttle to set throttle value. 
+
+There are two text boxes at the right at each of Aileron, Elevator, and Rudder. The first box indicates the sensitivity of the measurement. The second box (also the box at the right of "Throttle") indicates the number of copies of data that will be sent out. For example, if the numbers are 1, 2, 3, and 4, the APP will send 10 numbers with UDP, which are Aileron, Elevator, Elevator, Rudder, Rudder, Rudder, Throttle, Throttle, Throttle, Throttle. 
 
 ## Receiving Data
 
