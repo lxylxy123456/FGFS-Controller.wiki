@@ -8,7 +8,15 @@ Requirement: A Mac book, Xcode, an iPhone (be able to build an app on the device
 
 This program sends data which should be processed by FGFS's [Generic Protocol](http://wiki.flightgear.org/Generic_protocol). 
 
-Add `--generic=socket,in,12,,6789,udp,FILENAME` to your command when initializing FGFS. Replace `FILENAME` with your XML file, but without the suffix. The file should be placed in `/usr/share/flightgear/Protocol/`. For sample files, see [[ctl777.xml]] and [[ctlc172p.xml]]. 
+Add `--generic=socket,in,12,,6789,udp,FILENAME` to your command when initializing FGFS. Replace `FILENAME` with your XML file, but without the suffix. The file should be placed in `/usr/share/flightgear/Protocol/`. 
+
+You can follow the sample files to edit your own xml files. Note that for some planes, the property to control certain unit is different. For example, 777-200 uses `/controls/engines/engine/throttle` to control throttle, but c172p uses `/controls/engines/current-engine/throttle`. 
+
+For sample files, see [[ctl777.xml]] and [[ctlc172p.xml]]. 
+
+Sample commands: 
+    fgfs --aircraft=777-200 --generic=socket,in,12,,6789,udp,ctl777
+    fgfs --aircraft=c172p --generic=socket,in,12,,6789,udp,ctlc172p
 
 Then change the IP address in the app (default is `10.100.0.10`) to the IP address of your compuer. Make sure that the phone can send UDP packets to your computer (in the same subnet, no firewall, etc.)
 
