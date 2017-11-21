@@ -4,7 +4,7 @@ Welcome to the FGFS-Controller wiki!
 
 ## Introduction
 
-If you want to play [FGFS](http://www.flightgear.org/) with a Yoke but do not want to buy one, you can turn your iPhone into a Yoke (even with rudder). 
+If you want to play [FGFS](http://www.flightgear.org/) with a [Yoke](http://wiki.flightgear.org/Input_device#Joystick_or_yoke.3F) but do not want to buy one, you can turn your iPhone into a Yoke (even with rudder). 
 
 ## Requirement
 
