@@ -1,12 +1,14 @@
 Follow the following steps to control 777-200 with FGFS Controller
 
+0. Install 777-200 if you do not have it in the default list (`fgfs --show-aircrafts`)
+
 1. Copy [[ctl777.xml]] to `/usr/share/flightgear/Protocol/ctl777.xml` (for linux)
 
 2. Run the following code to initialize FGFS
 
 	fgfs --aircraft=777-200 --generic=socket,in,12,,6788,udp,ctl777
 
-3. Run the following Python3 script to copy 'throttle' data
+3. Run the following Python3 script to make a copy of throttle data
 
 	from socket import *
 	import struct
