@@ -28,10 +28,11 @@ You can follow the sample files to edit your own xml files. Note that for some p
 
 For sample files, see [[ctl777.xml]] and [[ctlc172p.xml]]. 
 
-Sample commands: 
+Sample commands : 
 
-    fgfs --aircraft=777-200 --generic=socket,in,12,,6789,udp,ctl777
     fgfs --aircraft=c172p --generic=socket,in,12,,6789,udp,ctlc172p
+
+See sample project of [[Controlling 777 200|777 200 Instruction]]
 
 ### Networking
 
