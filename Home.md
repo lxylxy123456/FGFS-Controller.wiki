@@ -38,3 +38,35 @@ Sample commands:
 Then change the IP address in the app (default is `10.100.0.10`) to the IP address of your compuer. Make sure that the phone can send UDP packets to your computer (in the same subnet, no firewall, etc.)
 
 The app sends four float numbers in binary and big-endian format to your computer, which are (aileron, elevator, rudder, and throttle). 
+
+### Debugging
+
+You can change the second parameter of generic command to "out" and add your IP address (i.e. `--generic=socket,out,12,127.0.0.1,6789,udp,FILENAME`) in order to let FGFS write data out. 
+
+You can use two simple Python3 programs to receive and send data. 
+
+Receiving data
+
+	from socket import *
+	import struct
+	s = socket(AF_INET, SOCK_DGRAM)
+	s.bind(('0.0.0.0', 6789))
+	a = None
+	while 1:
+		b = a
+		a = s.recv(1000)
+		print(struct.unpack('>ffff', a))	# binary
+		# print(a)				# plain
+		if b != a : print('\a', end='', flush=True)
+
+Sending data
+
+	from socket import *
+	import struct
+	s = socket(AF_INET, SOCK_DGRAM)
+	while 1:
+		data = tuple(map(float, input().split()))
+		msg = struct.pack('>ffff', *data)	# binary
+		# msg = b'%f\t%f\t%f\t%f\n' % data	# plain
+		s.sendto(msg, ('127.0.0.1', 6789)) and 0 or None
+		print(msg)
