@@ -24,7 +24,7 @@ This program sends data which should be processed by FGFS's [Generic Protocol](h
 
 Add `--generic=socket,in,12,,6789,udp,FILENAME` to your command when initializing FGFS. Replace `FILENAME` with your XML file, but without the suffix. The file should be placed in `/usr/share/flightgear/Protocol/`. 
 
-You can follow the sample files to edit your own xml files. Note that for some planes, the property to control certain unit is different. For example, 777-200 uses `/controls/engines/engine/throttle` to control throttle, but c172p uses `/controls/engines/current-engine/throttle`. 
+You can follow the sample files to edit your own xml files. Note that for some planes, the property to control certain unit is different. For example, 777-200 uses `/controls/engines/engine/throttle` to control throttle, but c172p uses `/controls/engines/current-engine/throttle`. Refer to [Property Tree](http://wiki.flightgear.org/Property_tree) in FGFS's wiki
 
 For sample files, see [[ctl777.xml]] and [[ctlc172p.xml]]. 
 
