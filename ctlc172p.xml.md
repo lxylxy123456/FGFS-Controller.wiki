@@ -1,6 +1,7 @@
 Sample file: ctlc172p.xml
 
 Should be placed at `/usr/share/flightgear/Protocol/ctlc172p.xml` (for Linux)
+
 	<?xml version="1.0"?>
 	<PropertyList>
 		<generic>
