@@ -22,13 +22,15 @@ This program sends data which should be processed by FGFS's [Generic Protocol](h
 
 ### Editing XML and commands
 
-Add `--generic=socket,in,12,,6789,udp,FGFSController` to your command when initializing FGFS. The default configuration file for FGFS is [[FGFSController.xml]] (you have to download it and place it in `/usr/share/flightgear/Protocol/`). Replace `FGFSController` with your own XML file's name if you are creating your own file, but without the suffix. The file should be placed in `/usr/share/flightgear/Protocol/`. 
+Download [[FGFSController.xml]] to `/usr/share/flightgear/Protocol/` (for Linux)
+
+Add `--generic=socket,in,12,,6789,udp,FGFSController` to your command when initializing FGFS. 6789 is the default port number. Replace `FGFSController` with your own XML file's name if you are creating your own file, but without the suffix. The file should be placed in `/usr/share/flightgear/Protocol/`. 
 
 You can follow the sample files to edit your own xml files. Note that for some planes, the property to control certain unit is different. For example, 777-200 uses `/controls/engines/engine/throttle` and `/controls/engines/engine[1]/throttle` to control throttle, but c172p uses `/controls/engines/current-engine/throttle`. Refer to [Property Tree](http://wiki.flightgear.org/Property_tree) in FGFS's wiki
 
-Sample commands : 
+Sample command : 
 
-    fgfs --aircraft=c172p --generic=socket,in,12,,6789,udp,ctlc172p
+    fgfs --aircraft=c172p --generic=socket,in,12,,6789,udp,FGFSController
 
 See sample project of [[Controlling 777 200|777 200 Instruction]]
 
