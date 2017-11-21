@@ -1,6 +1,6 @@
-Sample file: ctl777.xml
+Sample file: FGFSController.xml
 
-Should be placed at `/usr/share/flightgear/Protocol/ctl777.xml` (for Linux)
+Should be placed at `/usr/share/flightgear/Protocol/FGFSController.xml` (for Linux)
 
 	<?xml version="1.0"?>
 	<PropertyList>
@@ -25,6 +25,11 @@ Should be placed at `/usr/share/flightgear/Protocol/ctl777.xml` (for Linux)
 				<chunk>
 					<node>/controls/flight/rudder</node>
 					<name>rudder</name>
+					<type>float</type>
+				</chunk>
+				<chunk>
+					<node>/controls/engines/current-engine/throttle</node>
+					<name>throttle</name>
 					<type>float</type>
 				</chunk>
 				<chunk>
@@ -56,6 +61,11 @@ Should be placed at `/usr/share/flightgear/Protocol/ctl777.xml` (for Linux)
 				<chunk>
 					<node>/controls/flight/rudder</node>
 					<name>rudder</name>
+					<type>float</type>
+				</chunk>
+				<chunk>
+					<node>/controls/engines/current-engine/throttle</node>
+					<name>throttle</name>
 					<type>float</type>
 				</chunk>
 				<chunk>
