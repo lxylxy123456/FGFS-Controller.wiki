@@ -1,0 +1,13 @@
+Welcome to the FGFS-Controller wiki!
+
+If you want to play [FGFS](http://www.flightgear.org/) with a Yoke but do not want to buy one, you can turn your iPhone into a Yoke (even with rudder). 
+
+Requirement: A Mac book, Xcode, an iPhone (be able to build an app on the device)
+
+# Generic Protocol
+
+Referring to [FGFS's wiki](http://wiki.flightgear.org/Generic_protocol), add `--generic=socket,in,12,,6789,udp,FILENAME` to your command when initializing FGFS. Replace `FILENAME` with your XML file, but without the suffix. The file should be placed in `/usr/share/flightgear/Protocol/`. 
+
+Then change the IP address in the app (default is `10.100.0.10`) to the IP address of your compuer. Make sure that the phone can send UDP packets to your computer (in the same subnet, no firewall, etc.)
+
+The app sends four float numbers in binary and big-endian format to your computer, which are (aileron, elevator, rudder, and throttle). 
