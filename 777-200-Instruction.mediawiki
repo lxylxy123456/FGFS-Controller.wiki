@@ -4,7 +4,7 @@ Follow the following steps to control 777-200 with FGFS Controller
 
 # Copy [[FGFSController.xml]] to `/usr/share/flightgear/Protocol/FGFSController.xml` (for linux)
 
-# Run the following code to initialize FGFS<br /><source>fgfs --aircraft=777-200 --generic=socket,in,12,,6788,udp,ctl777</source>
+# Run the following code to initialize FGFS<br /><source>fgfs --aircraft=777-200 --generic=socket,in,12,,6788,udp,FGFSController</source>
 
 # Send data from your mobile phone
 
