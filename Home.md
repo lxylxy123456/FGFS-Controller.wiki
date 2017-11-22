@@ -1,5 +1,3 @@
-# Welcome
-
 Welcome to the FGFS-Controller wiki!
 
 ## Introduction
@@ -17,6 +15,10 @@ Set the "IP address" to the IP address of your computer playing FGFS, set the Po
 Tilt the phone to see changes in Aileron, Elevator, and Rudder. Click on the three buttons to set the current position to 0. Toggle Throttle to set throttle value. 
 
 There are two text boxes at the right at each of Aileron, Elevator, and Rudder. The first box indicates the sensitivity of the measurement. The second box (also the box at the right of "Throttle") indicates the number of copies of data that will be sent out. For example, if the numbers are 1, 2, 3, and 4, the APP will send 10 numbers with UDP, which are Aileron, Elevator, Elevator, Rudder, Rudder, Rudder, Throttle, Throttle, Throttle, Throttle. 
+
+### About the Text
+
+There are several text labels, which shows the raw data and are intended to make debugging easier. Ax, Ay, and Az are raw data from the acclerometer, and Hdg is the raw data from device heading (calculated by the operating system). Aileron, Elevator, Rudder, and Throttle are calculated value by this program, and the exact data are sent to the IP address. 
 
 ## Receiving Data
 
